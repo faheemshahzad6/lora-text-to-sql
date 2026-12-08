@@ -1,0 +1,19 @@
+# LoRA settings for mlx-lm's trainer. Keys follow mlx_lm.lora's config file format.
+fine_tune_type: lora
+num_layers: -1          # adapt every transformer layer
+lora_parameters:
+  rank: 8
+  scale: 20.0
+  dropout: 0.0
+  # Attention projections only: keeps the adapter small enough to commit.
+  keys: ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj"]
+batch_size: 8
+learning_rate: 1.0e-5
+optimizer: adam
+mask_prompt: true       # loss on the SQL answer only, not on the prompt
+max_seq_length: 1024    # longest training example is 721 tokens
+grad_checkpoint: false
+val_batches: 13         # about 100 validation examples per check, to keep checks cheap
+steps_per_report: 25
+seed: 42
+epochs: 1
