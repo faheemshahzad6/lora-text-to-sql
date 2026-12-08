@@ -1,0 +1,64 @@
+{
+  "name": "large-reference",
+  "model": "mlx-community/Qwen3-8B-4bit",
+  "revision": "545dc4251c05440727734bcd94334791f6ab0192",
+  "params": "8B",
+  "precision": "4-bit",
+  "adapter": null,
+  "test_examples": 600,
+  "execution_accuracy": 0.7183,
+  "execution_accuracy_ci95": [
+    0.681,
+    0.7528
+  ],
+  "valid_sql": 0.99,
+  "correct": 431,
+  "by_complexity": {
+    "aggregation": {
+      "correct": 86,
+      "total": 150,
+      "accuracy": 0.5733
+    },
+    "basic SQL": {
+      "correct": 270,
+      "total": 314,
+      "accuracy": 0.8599
+    },
+    "multiple_joins": {
+      "correct": 7,
+      "total": 13,
+      "accuracy": 0.5385
+    },
+    "set operations": {
+      "correct": 3,
+      "total": 9,
+      "accuracy": 0.3333
+    },
+    "single join": {
+      "correct": 45,
+      "total": 72,
+      "accuracy": 0.625
+    },
+    "subqueries": {
+      "correct": 16,
+      "total": 25,
+      "accuracy": 0.64
+    },
+    "window functions": {
+      "correct": 4,
+      "total": 17,
+      "accuracy": 0.2353
+    }
+  },
+  "decoding": "greedy",
+  "max_new_tokens": 256,
+  "load_seconds": 1.6,
+  "batch_generation_seconds": 937.3,
+  "batch_peak_memory_gb": 9.26,
+  "single_request": {
+    "requests": 20,
+    "generation_tokens_per_s": 26.5,
+    "prompt_tokens_per_s": 316.8,
+    "peak_memory_gb": 5.16
+  }
+}

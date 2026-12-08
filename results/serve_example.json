@@ -1,0 +1,10 @@
+{
+  "serve_command": "uv run mlx_lm.server --model models/qwen3-1.7b-text2sql --port 8080 --chat-template-args '{\"enable_thinking\": false}'",
+  "question": "Find the average travel time (in days) for vessels traveling between the Port of Valparaiso and the Port of Singapore in the first half of 2021, ranked by the average travel time in ascending order.",
+  "reply": "SELECT AVG(travel_time) as avg_travel_time FROM VesselTravel WHERE route = 7 AND departure_date BETWEEN '2021-01-01' AND '2021-06-30' GROUP BY vessel_id ORDER BY avg_travel_time ASC;",
+  "reference_sql": "SELECT route, AVG(travel_time) as avg_travel_time FROM VesselTravel WHERE route = 7 AND departure_date >= '2021-01-01' AND departure_date < '2021-07-01' GROUP BY route ORDER BY avg_travel_time ASC;",
+  "executes": true,
+  "same_result_as_reference": false,
+  "request_seconds": 1.67,
+  "completion_tokens": 60
+}

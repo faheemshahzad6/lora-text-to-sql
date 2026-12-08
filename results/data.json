@@ -1,0 +1,50 @@
+{
+  "dataset": "gretelai/synthetic_text_to_sql",
+  "revision": "740ab236e64503fba51be1101df7a1be83bf455d",
+  "seed": 42,
+  "source_rows": {
+    "train": 100000,
+    "test": 5851
+  },
+  "scan_limit": null,
+  "filter_reasons": {
+    "train": {
+      "query error": 19401,
+      "empty result": 14142,
+      "kept": 53730,
+      "context error": 2400,
+      "not a read query": 10200,
+      "no schema": 127
+    },
+    "test": {
+      "kept": 3185,
+      "not a read query": 610,
+      "empty result": 836,
+      "query error": 1053,
+      "context error": 158,
+      "no schema": 9
+    }
+  },
+  "usable": {
+    "train_pool": 53730,
+    "test_pool": 3185
+  },
+  "test_pool_after_dedupe": 3184,
+  "test_dropped_question_in_train": 1,
+  "splits": {
+    "train": 8000,
+    "valid": 300,
+    "test": 600
+  },
+  "test_ordered_share": 0.11166666666666666,
+  "test_complexity": {
+    "aggregation": 150,
+    "basic SQL": 314,
+    "multiple_joins": 13,
+    "subqueries": 25,
+    "single join": 72,
+    "window functions": 17,
+    "set operations": 9
+  },
+  "seconds": 10.8
+}

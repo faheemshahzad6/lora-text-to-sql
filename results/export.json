@@ -1,0 +1,9 @@
+{
+  "base_model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "adapter": "adapters/n2000",
+  "fused_model": "models/qwen3-1.7b-text2sql",
+  "fused_model_mb": 3452.6,
+  "adapter_mb": 12.87,
+  "fuse_seconds": 6.0
+}

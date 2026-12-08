@@ -1,0 +1,78 @@
+{
+  "name": "n500",
+  "base_model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "train_examples": 500,
+  "valid_examples": 300,
+  "epochs": 1,
+  "iterations": 63,
+  "config": {
+    "fine_tune_type": "lora",
+    "num_layers": -1,
+    "lora_parameters": {
+      "rank": 8,
+      "scale": 20.0,
+      "dropout": 0.0,
+      "keys": [
+        "self_attn.q_proj",
+        "self_attn.k_proj",
+        "self_attn.v_proj",
+        "self_attn.o_proj"
+      ]
+    },
+    "batch_size": 8,
+    "learning_rate": 1e-05,
+    "optimizer": "adam",
+    "mask_prompt": true,
+    "max_seq_length": 1024,
+    "grad_checkpoint": false,
+    "val_batches": 13,
+    "steps_per_report": 25,
+    "seed": 42
+  },
+  "trainable_parameters": 3211264,
+  "train_seconds": 859.6,
+  "peak_memory_gb": 15.89,
+  "adapter_file_mb": 12.87,
+  "final_train_loss": 0.17217117089491624,
+  "valid_loss": [
+    {
+      "iteration": 0,
+      "loss": 2.4691
+    },
+    {
+      "iteration": 14,
+      "loss": 0.2587
+    },
+    {
+      "iteration": 29,
+      "loss": 0.2169
+    },
+    {
+      "iteration": 44,
+      "loss": 0.1877
+    },
+    {
+      "iteration": 59,
+      "loss": 0.1904
+    },
+    {
+      "iteration": 62,
+      "loss": 0.2184
+    }
+  ],
+  "train_loss": [
+    {
+      "iteration": 25,
+      "loss": 0.5197
+    },
+    {
+      "iteration": 50,
+      "loss": 0.1893
+    },
+    {
+      "iteration": 63,
+      "loss": 0.1722
+    }
+  ]
+}

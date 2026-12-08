@@ -1,0 +1,64 @@
+{
+  "name": "lora-n500",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "params": "1.7B",
+  "precision": "bf16",
+  "adapter": "adapters/n500",
+  "test_examples": 600,
+  "execution_accuracy": 0.6867,
+  "execution_accuracy_ci95": [
+    0.6485,
+    0.7225
+  ],
+  "valid_sql": 0.965,
+  "correct": 412,
+  "by_complexity": {
+    "aggregation": {
+      "correct": 86,
+      "total": 150,
+      "accuracy": 0.5733
+    },
+    "basic SQL": {
+      "correct": 257,
+      "total": 314,
+      "accuracy": 0.8185
+    },
+    "multiple_joins": {
+      "correct": 5,
+      "total": 13,
+      "accuracy": 0.3846
+    },
+    "set operations": {
+      "correct": 3,
+      "total": 9,
+      "accuracy": 0.3333
+    },
+    "single join": {
+      "correct": 47,
+      "total": 72,
+      "accuracy": 0.6528
+    },
+    "subqueries": {
+      "correct": 10,
+      "total": 25,
+      "accuracy": 0.4
+    },
+    "window functions": {
+      "correct": 4,
+      "total": 17,
+      "accuracy": 0.2353
+    }
+  },
+  "decoding": "greedy",
+  "max_new_tokens": 256,
+  "load_seconds": 3.7,
+  "batch_generation_seconds": 347.0,
+  "batch_peak_memory_gb": 7.48,
+  "single_request": {
+    "requests": 20,
+    "generation_tokens_per_s": 12.2,
+    "prompt_tokens_per_s": 469.4,
+    "peak_memory_gb": 4.0
+  }
+}
