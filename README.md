@@ -1,5 +1,7 @@
 # LoRA fine-tuning for text to SQL
 
+Built and measured by [Coreferent](https://www.coreferent.com): how much LoRA fine-tuning lifts a small model's text-to-SQL accuracy, scored by running every query. Write-up: [coreferent.com/work/lora-text-to-sql](https://www.coreferent.com/work/lora-text-to-sql). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository fine-tunes a small open-weight language model, Qwen3-1.7B, with LoRA for one
 narrow task: given a database schema with some rows and a question in English, write the SQLite
 query that answers it. The check is execution accuracy: each predicted query is run against a
